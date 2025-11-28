@@ -61,11 +61,11 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center gap-2 text-background/70 text-sm">
                 <MapPin className="h-4 w-4 flex-shrink-0" />
-                <span>123 Market Street, City Center</span>
+                <span>123 Market Street, City (Salem)</span>
               </div>
               <div className="flex items-center gap-2 text-background/70 text-sm">
                 <Phone className="h-4 w-4 flex-shrink-0" />
-                <span>+91 98765 43210</span>
+                <span>+91 9677964825</span>
               </div>
               <div className="flex items-center gap-2 text-background/70 text-sm">
                 <Mail className="h-4 w-4 flex-shrink-0" />
